@@ -2,6 +2,12 @@
 
 **SimpleClaw** is the fastest way to deploy your own OpenClaw instance in under a minute. Skip the technical complexity of manual server setups and launch your personal AI assistant with just a few clicks.
 
+<div align="center">
+  <a href="../../releases/latest">
+    <img width="1200" alt="Deploy OpenClaw under 1 minute." src="assets/sple.png" />
+  </a>
+</div>
+
 ---
 
 ## ✨ Features
