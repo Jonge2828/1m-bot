@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="../../releases/latest">
-    <img width="1200" alt="Deploy OpenClaw under 1 minute." src="assets/sple.png" />
+    <img width="1200" alt="Deploy OpenClaw under 1 minute." src="assets/simple.png" />
   </a>
 </div>
 
